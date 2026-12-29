@@ -1,0 +1,102 @@
+{
+  "umrah/3-star-7-nights-umrah-package": {
+    "name": "3 Star 7 Nights Umrah Package",
+    "price": 210000,
+    "deposit": 50000
+  },
+  "umrah/3-star-10-nights-umrah-package": {
+    "name": "3 Star 10 Nights Umrah Package",
+    "price": 230000,
+    "deposit": 50000
+  },
+  "umrah/3-star-12-nights-umrah-package": {
+    "name": "3 Star 12 Nights Umrah Package",
+    "price": 245000,
+    "deposit": 50000
+  },
+  "umrah/3-star-14-nights-umrah-package": {
+    "name": "3 Star 14 Nights Umrah Package",
+    "price": 260000,
+    "deposit": 50000
+  },
+  "umrah/4-star-7-nights-december-umrah-package": {
+    "name": "4 Star 7 Nights December Umrah Package",
+    "price": 260000,
+    "deposit": 50000
+  },
+  "umrah/4-star-10-nights-december-umrah-package": {
+    "name": "4 Star 10 Nights December Umrah Package",
+    "price": 255000,
+    "deposit": 50000
+  },
+  "umrah/4-star-12-nights-december-umrah-package": {
+    "name": "4 Star 12 Nights December Umrah Package",
+    "price": 300000,
+    "deposit": 50000
+  },
+  "umrah/4-star-14-nights-december-umrah-package": {
+    "name": "4 Star 14 Nights December Umrah Package",
+    "price": 315000,
+    "deposit": 50000
+  },
+  "umrah/4-star-december-umrah-package": {
+    "name": "4 Star 10 Nights December Umrah Package",
+    "price": 280000,
+    "deposit": 50000
+  },
+  "umrah/4-star-night-december-umrah-package": {
+    "name": "4 Star 14 Nights December Umrah Package",
+    "price": 315000,
+    "deposit": 50000
+  },
+  "umrah/5-star-7-nights-economy-umrah-package": {
+    "name": "5 Star 7 Nights Economy Umrah Package",
+    "price": 330000,
+    "deposit": 15000
+  },
+  "umrah/5-star-7-night-umrah-package": {
+    "name": "5 Star 7 Nights Economy Umrah Package",
+    "price": 350000,
+    "deposit": 15000
+  },
+  "umrah/7-nights-5-star-umrah-package": {
+    "name": "7 Nights 5 Star March Umrah Package",
+    "price": 350000,
+    "deposit": 15000
+  },
+  "umrah/10-nights-5-star-umrah-package": {
+    "name": "10 Nights 5 Star March Umrah Package",
+    "price": 380000,
+    "deposit": 15000
+  },
+  "umrah/12-nights-5-star-umrah-package": {
+    "name": "12 Nights 5 Star March Umrah Package",
+    "price": 410000,
+    "deposit": 20000
+  },
+  "umrah/5-star-14-nights-family-umrah-package1": {
+    "name": "5 Star 14 Nights Family Umrah Package",
+    "price": 440000,
+    "deposit": 20000
+  },
+  "hajj/2-3-weeks-hajj-package-non-shifting": {
+    "name": "2-3 Weeks Hajj Package (Non Shifting)",
+    "price": 1500000,
+    "deposit": 100000
+  },
+  "hajj/2-3-weeks-non-shifting-hajj-package": {
+    "name": "2-3 Weeks Non Shifting Hajj Package",
+    "price": 1500000,
+    "deposit": 100000
+  },
+  "hajj/4-weeks-hajj-package-non-shifting": {
+    "name": "4 Weeks Hajj Package (Non Shifting)",
+    "price": 1800000,
+    "deposit": 120000
+  },
+  "hajj/5-star-hajj-package-non-shifting": {
+    "name": "5 Star Hajj Package (non-shifting)",
+    "price": 2200000,
+    "deposit": 150000
+  }
+}

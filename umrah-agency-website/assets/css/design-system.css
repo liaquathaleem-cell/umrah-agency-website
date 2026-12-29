@@ -1,0 +1,39 @@
+/* Design system page only */
+.sw {
+  height: 96px;
+  border-radius: var(--r-card);
+  border: 1px solid var(--line);
+  margin-bottom: var(--s3);
+}
+.spec {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: var(--s2) var(--s6);
+  align-items: center;
+  padding: var(--s4) 0;
+  border-bottom: 1px solid var(--line);
+}
+.states {
+  display: grid;
+  gap: var(--s5) var(--s4);
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  align-items: end;
+}
+.states > div {
+  display: grid;
+  gap: var(--s2);
+  justify-items: start;
+}
+.states .field {
+  width: 100%;
+}
+.states small {
+  color: inherit;
+}
+.box {
+  width: var(--n);
+  height: var(--n);
+  background: var(--navy);
+  border-radius: 4px;
+  margin-bottom: var(--s2);
+}

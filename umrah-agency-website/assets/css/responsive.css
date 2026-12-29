@@ -1,0 +1,245 @@
+/* Loaded last, so these rules win on smaller screens */
+/* TABLET */
+@media (max-width: 1080px) {
+  .nav {
+    display: none;
+  }
+  .burger {
+    display: inline-flex;
+  }
+  .finder form {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .hero .wrap,
+  .hero.home .wrap {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 0 var(--s6);
+  }
+  .detail {
+    grid-template-columns: 1fr;
+  }
+  .pkg .from {
+    display: block;
+  }
+  .buy .fields {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .buy .wide {
+    grid-column: span 2;
+  }
+  .trio {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-inline: -20px;
+    padding: var(--s1) 20px var(--s5);
+    scroll-padding-inline: 20px;
+  }
+  .trio > * {
+    flex: 0 0 44%;
+    scroll-snap-align: start;
+  }
+  .legal {
+    grid-template-columns: 1fr;
+  }
+  .legal nav {
+    columns: 2;
+    column-gap: var(--s6);
+  }
+  .legal nav h2 {
+    column-span: all;
+  }
+  .ftr .cols {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .ftr .cols > :first-child {
+    grid-column: 1/-1;
+  }
+  .arch {
+    height: 420px;
+  }
+}
+/* PHONE */
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 88px;
+  }
+  .hdr .wrap {
+    min-height: 72px;
+  }
+  .hdr .btn {
+    display: none;
+  }
+  .logo img {
+    width: 98px;
+    height: 56px;
+  }
+  .hero .wrap,
+  .hero.home .wrap {
+    grid-template-columns: 1fr;
+  }
+  .hero .txt,
+  .hero.home .txt {
+    padding-block: var(--s7) 0;
+  }
+  .hero .pic {
+    padding-top: var(--s6);
+    max-width: 320px;
+    width: 100%;
+    margin-inline: auto;
+  }
+  .hero .actions .btn {
+    flex: 1 1 140px;
+  }
+  .finder form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: var(--s4);
+  }
+  .finder .btn {
+    grid-column: 1/-1;
+  }
+  .finder .field:first-child {
+    grid-column: 1/-1;
+  }
+  .split.even {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .panel {
+    padding: var(--s5) var(--s4);
+  }
+  .scroller {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-inline: -20px;
+    padding: var(--s1) 20px var(--s5);
+    gap: var(--s4);
+    scroll-padding-inline: 20px;
+  }
+  .scroller > *,
+  .trio > * {
+    flex: 0 0 86%;
+    scroll-snap-align: start;
+  }
+  .seasons {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s5) var(--s4);
+  }
+  .seasons h3 {
+    font-size: var(--t-xl);
+  }
+  .rows a {
+    grid-template-columns: 1fr 24px;
+    padding-inline: 0;
+  }
+  .rows a > :nth-child(2) {
+    grid-row: 2;
+  }
+  .rows a > :nth-child(3) {
+    grid-row: 3;
+  }
+  .rows a > .i {
+    grid-area: 1/2/4/3;
+  }
+  .steps {
+    gap: var(--s5);
+  }
+  .steps li {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+  }
+  .steps b {
+    grid-row: 1/3;
+  }
+  .steps h3 {
+    margin-top: 2px;
+  }
+  .shots {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .shots > .shot {
+    height: 280px;
+  }
+  .shots > div {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    height: 92px;
+  }
+  .keyfacts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .buy .fields,
+  .fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .legal nav {
+    columns: 1;
+  }
+  .arch {
+    height: 320px;
+    max-width: 280px;
+  }
+  .ftr .cols {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cta .btn {
+    flex: 1;
+  }
+  .cta .actions {
+    width: 100%;
+  }
+  .dock {
+    position: sticky;
+    bottom: 0;
+    z-index: 15;
+    display: flex;
+    gap: var(--s3);
+    background: #fff;
+    border-top: 1px solid var(--line);
+    padding: var(--s2) var(--s4) max(var(--s2), env(safe-area-inset-bottom));
+  }
+  .dock .btn {
+    flex: 1;
+  }
+  .spec {
+    grid-template-columns: 1fr;
+  }
+  .compare tbody th,
+  .compare thead td {
+    max-width: 120px;
+  }
+}
+@media (max-width: 360px) {
+  .fields,
+  .buy .fields {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 3s !important;
+    transition: none !important;
+  }
+  .skel i {
+    animation: none;
+  }
+  .card:hover {
+    transform: none;
+  }
+  .season:hover img,
+  .shot:hover img {
+    transform: none;
+  }
+}
+@media (forced-colors: active) {
+  .btn,
+  .chip {
+    border-color: ButtonText;
+  }
+}

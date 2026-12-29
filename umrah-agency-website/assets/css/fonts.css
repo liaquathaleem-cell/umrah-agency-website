@@ -1,0 +1,12 @@
+/* Fonts are stored in this project, so no outside service is needed. */
+@font-face {
+  font-family: Marcellus;
+  font-display: swap;
+  src: url(../fonts/marcellus.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url(../fonts/dm-sans.woff2) format('woff2');
+}

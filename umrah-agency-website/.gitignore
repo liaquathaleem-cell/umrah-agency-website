@@ -1,0 +1,14 @@
+# Installed packages
+node_modules/
+
+# Private settings and keys
+.env
+.env.*
+
+# System and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
